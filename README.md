@@ -89,6 +89,6 @@ Portuguese (native) · English (fluent) · Spanish (advanced) · Italian (basic)
 
 <div align="center">
 
-[Portfolio](https://arthurceicorrea.github.io/) · [LinkedIn](https://www.linkedin.com/in/arthurceicorrea/)
+[Portfolio](https://arthurceicorrea.dev) · [LinkedIn](https://www.linkedin.com/in/arthurceicorrea/)
 
 </div>
