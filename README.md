@@ -4,7 +4,7 @@
 
 *Sapientis est ordinare.* It belongs to the wise to order. (St. Thomas Aquinas)
 
-**Software Engineering student at FIAP · DevOps, Applied AI & Security**
+**Software Engineering student at FIAP · DevSecOps, Applied AI & Security**
 
 São Paulo, Brazil (UTC−3) · [Portfolio](https://arthurceicorrea.dev) · [LinkedIn](https://www.linkedin.com/in/arthurceicorrea/) · [Email](mailto:arthurceicorrea@gmail.com) · [CV (PDF)](https://arthurceicorrea.dev/cv/arthur-cei-correa-cv-en.pdf)
 
