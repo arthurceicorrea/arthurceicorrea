@@ -33,9 +33,9 @@ Software Engineering student at FIAP (expected December 2027), based in São Pau
 
 ## Projects
 
-### Vinheria Agnello — infrastructure integration
+### [Vinheria Agnello](https://github.com/CodeSquad-FIAP/VinheriaAgnello) — infrastructure integration
 
-`FIAP · 2026 · Team CodeSquad · private repository, code available for demonstration in interviews`
+`FIAP · 2026 · Team CodeSquad`
 
 - Integrated two .NET microservices with Docker Compose, DNS and DHCP (dnsmasq), JWT authentication and TLS.
 - Configured a Jenkins pipeline that builds, publishes and deploys the services, with automated validation scripts and execution evidence.
