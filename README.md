@@ -2,116 +2,71 @@
 
 # Arthur Cei Corrêa
 
-*Sapientis est ordinare.* It belongs to the wise to order. (St. Thomas Aquinas)
+*Sapientis est ordinare.* «It belongs to the wise to order.» — St. Thomas Aquinas
 
-**Software Engineering student at FIAP · DevSecOps, Applied AI & Security**
+**DevOps · Applied AI · Security**
 
-São Paulo, Brazil (UTC−3) · [Portfolio](https://arthurceicorrea.dev) · [LinkedIn](https://www.linkedin.com/in/arthurceicorrea/) · [Email](mailto:arthurceicorrea@gmail.com) · [CV (PDF)](https://arthurceicorrea.dev/cv/arthur-cei-correa-cv-en.pdf)
+Software Engineering student at FIAP · São Paulo, Brazil (UTC−3)
+
+[Portfolio](https://arthurceicorrea.dev/en/) · [LinkedIn](https://www.linkedin.com/in/arthurceicorrea/) · [Email](mailto:arthurceicorrea@gmail.com) · [CV (PDF)](https://arthurceicorrea.dev/cv/arthur-cei-correa-cv-en.pdf)
+
+I reply within two days.
 
 </div>
 
 > [!NOTE]
-> **Open to opportunities:** internship or junior role in DevOps, applied AI and security · available immediately · remote or hybrid · Brazil or abroad (Italy, Poland, USA).
+> **Looking for** an internship or junior role in DevOps, applied AI and security · **Start:** immediately · **Work mode:** remote or hybrid, in Brazil or abroad
 
-## About
-
-Software Engineering student at FIAP (expected December 2027), based in São Paulo, Brazil. I focus on DevOps, applied AI and security.
-
----
-
-## Experience
-
-### DevOps Intern · Vivo (Telefônica Brasil)
-
-`Aug 2024 – Dec 2025`
-
-- Supported, under supervision, the maintenance and optimization of CI/CD pipelines in Azure DevOps, and helped the team analyze pipeline bottlenecks.
-- Gained hands-on knowledge of Terraform and Kubernetes in the team's environments.
-- Studied and followed in practice reliability concepts (SLI, SLO, SLA).
-
----
+Graduating in December 2027. I interned in DevOps at Vivo from August 2024 to December 2025, where I observed, studied and contributed under supervision. I work best with clear tasks and written communication.
 
 ## Projects
 
-### [Vinheria Agnello](https://github.com/CodeSquad-FIAP/VinheriaAgnello) — infrastructure integration
+What I did in each one. The problem each one solves and the full story are on [my portfolio](https://arthurceicorrea.dev/en/#projects).
 
-`FIAP · 2026 · Team CodeSquad`
+**[arthurceicorrea.dev](https://github.com/arthurceicorrea/arthurceicorrea.github.io)** · 2026, personal project
+A portfolio in four languages, accessible and free of third-party resources, published only after it passes automated tests. I conceived and led the project: I set the requirements, the pipeline checks and the priorities for each improvement. I used AI as a tool to write the code. How it is built: [*Sapientis est ordinare*: A Personal Website Built Like a Production System](https://arthurceicorrea.dev/en/articles/built-like-a-production-system/).
+`HTML` `CSS` `GitHub Pages` `GitHub Actions` `Python` `Playwright` `axe-core` `Lighthouse`
 
-- Integrated two .NET microservices with Docker Compose, DNS and DHCP (dnsmasq), JWT authentication and TLS.
-- Configured a Jenkins pipeline that builds, publishes and deploys the services, with automated validation scripts and execution evidence.
-- Also contributed Tableau and Node-RED (MQTT) dashboards.
+**[Frio Solidário](https://github.com/CodeSquad-FIAP/Frio-Solidario-Global-Solution)** · FIAP Global Solution 2026/2, November 2026, with team CodeSquad
+I handled security and testing for the .NET API, which monitors the cold chain of food banks: JWT authentication, role-based access, per-institution data isolation, and protection against SQL injection and XSS; an 8-case test plan executed with evidence, and xUnit tests of the business rules, such as the alert rule.
+`.NET 10` `EF Core` `PostgreSQL` `JWT` `BCrypt` `xUnit`
 
-**Stack:** `Docker Compose` `.NET` `dnsmasq` `JWT` `TLS` `Jenkins` `Tableau` `Node-RED`
+**[Vinheria Agnello: infrastructure integration](https://github.com/CodeSquad-FIAP/VinheriaAgnello)** · FIAP, 2026, with team CodeSquad
+I integrated and validated two .NET microservices with Docker Compose, with DNS and DHCP (dnsmasq), JWT authentication and TLS, and configured the Jenkins pipeline that builds, publishes and deploys them, with automated validation scripts and execution evidence. I also contributed Tableau and Node-RED (MQTT) dashboards.
+`Docker Compose` `.NET` `dnsmasq` `JWT` `TLS` `Jenkins` `Tableau` `Node-RED`
 
-### [Frio Solidário](https://github.com/CodeSquad-FIAP/Frio-Solidario-Global-Solution)
+## Experience and education
 
-`FIAP · Global Solution 2026/2 · Team CodeSquad · November 2026`
+**DevOps intern, Vivo (Telefônica Brasil)** · August 2024 – December 2025
+Under supervision, I observed, studied and contributed: I supported the maintenance and optimization of CI/CD pipelines in Azure DevOps and the analysis of bottlenecks, in environments built with Terraform, Docker, Kubernetes and Linux, and studied reliability concepts (SLI, SLO and SLA) in practice.
 
-Monitors the cold chain in food banks and donor shops: sensors measure temperature, humidity and door opening, the API checks each reading against the equipment's range, and the app warns the volunteer before a batch is lost. I was responsible for the security and testing of the .NET API:
-
-- JWT authentication, role-based access and per-institution data isolation.
-- Protection against SQL injection and XSS.
-- A test plan executed with evidence, and xUnit tests of the business rules.
-
-**Stack:** `.NET 10` `EF Core` `PostgreSQL` `JWT` `BCrypt` `xUnit`
-
-### [SellOut EasyTrack](https://github.com/arthurceicorrea/SellOutEasyTrack)
-
-`2nd place · FIAP Challenge 2025 (Asteria) · Team CodeSquad`
-
-- Sales-management desktop application. I developed the core back-end logic.
-
-**Stack:** `Java 11` `Maven` `MySQL` `FlatLaf` `JUnit` `R`
-
-### [arthurceicorrea.dev](https://github.com/arthurceicorrea/arthurceicorrea.github.io)
-
-`Personal project · 2026`
-
-- Portfolio in four languages (PT, EN, ES, IT), published to GitHub Pages only after automated tests pass.
-- I conceived and led the project, using AI as a tool to write the code.
-
-**Stack:** `HTML` `CSS` `GitHub Pages` `GitHub Actions` `Python` `Playwright` `axe-core` `Lighthouse`
-
----
+**Bachelor's degree in Software Engineering, FIAP (São Paulo)** · February 2023 – December 2027 (expected)
+Coursework labs: Linux (Debian, SSH), Windows Server (Active Directory, DHCP, DNS), Jenkins and GitHub Actions, machine learning with Python and scikit-learn.
 
 ## Writing
 
-- [From Purism to Prudence: Artificial Intelligence and the Right Order of Means](https://www.linkedin.com/pulse/from-purism-prudence-teleological-error-resistance-arthur-cei-corr%C3%AAa-awqef/) — LinkedIn, August 2026. An essay on the use of AI at work, in the light of the Aristotelian-Thomistic tradition.
+- [*Sapientis est ordinare*: A Personal Website Built Like a Production System](https://arthurceicorrea.dev/en/articles/built-like-a-production-system/) · November 2026. How this portfolio is built and run: every change goes through a pull request and a pipeline of automated checks, with a strict security policy and no trackers, and how AI was used.
+- [From Purism to Prudence: Artificial Intelligence and the Right Order of Means](https://arthurceicorrea.dev/en/articles/from-purism-to-prudence/) · August 2026. An essay on using AI at work, in the light of the Aristotelian-Thomistic tradition.
 
----
-
-## Coursework labs
-
-- Linux (Debian, shell, SSH)
-- Windows Server (Active Directory, DHCP, DNS)
-- Jenkins and GitHub Actions
-- AWS and Azure
-- Machine learning with Python and scikit-learn
-
----
+[All articles](https://arthurceicorrea.dev/en/articles/)
 
 ## Skills
 
+<details>
+<summary>Technologies I have had hands-on contact with: in my internship, in projects and in coursework labs.</summary>
+
+<br>
+
 | | |
 |---|---|
-| **DevOps & cloud** | `Azure DevOps` `Jenkins` `GitHub Actions` `Docker` `Docker Compose` `Git` `Terraform` `Kubernetes` `AWS` `Azure` |
-| **Operating systems** | `Linux` `Windows Server` |
-| **Applied AI & data** | `Python` `scikit-learn` `pandas` `LangGraph` `RAG` `ChromaDB` `R` `Tableau` `Power BI` |
-| **Security & networking** | `JWT` `TLS` `RBAC` `SQL injection & XSS protection` `DNS` `DHCP` |
-| **Testing** | `JUnit` `xUnit` `Cucumber (BDD)` `manual & automated testing` |
-| **Languages & frameworks** | `Java` `C#` `.NET` `Python` `JavaScript` `SQL` `R` |
-| **Databases** | `MySQL` `Oracle Database` `PostgreSQL` |
+| **DevOps and cloud** | Azure DevOps, CI/CD (Jenkins, GitHub Actions), Docker, Docker Compose, Git; working knowledge of Terraform and Kubernetes (internship); AWS and Azure (labs) |
+| **Operating systems** | Linux (Debian, shell, SSH), Windows Server (Active Directory, DHCP, DNS) |
+| **Applied AI and data** | Python (scikit-learn, pandas), LangGraph, RAG, ChromaDB; R, Tableau, Power BI |
+| **Security and networking** | An area of study, with practical application in academic projects: JWT authentication, TLS, role-based access, protection against SQL injection and XSS; networking: DNS and DHCP |
+| **Testing** | JUnit, xUnit and Cucumber (BDD); manual testing, with a plan and evidence, and automated tests |
+| **Programming languages** | Java, C#, Python, JavaScript, SQL, R |
+| **Databases** | SQL, MySQL, Oracle Database (relational modeling) |
 
----
+</details>
 
-## Languages
-
-Portuguese (native) · English (fluent) · Spanish (advanced) · Italian (basic) · Latin (basic)
-
----
-
-<div align="center">
-
-[Portfolio](https://arthurceicorrea.dev) · [LinkedIn](https://www.linkedin.com/in/arthurceicorrea/) · [Email](mailto:arthurceicorrea@gmail.com) · [CV (PDF)](https://arthurceicorrea.dev/cv/arthur-cei-correa-cv-en.pdf)
-
-</div>
+**Languages:** Portuguese (native) · English (fluent) · Spanish (advanced) · Italian (basic) · Latin (basic)
